@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naing Naing Htun | Portfolio</title>
+   <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+  
+  <meta name="description" content="Portfolio of {{Naing Naing Htun}} — Data Analyst specializing in SQL, Excel, Python, and BI dashboards.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"> Naing Naing Htun <span class="muted">| Data Analyst / Business Analyst</span></a>
+      <nav id="nav" class="nav">
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" onclick="toggleNav()">☰</button>
+    </div>
+  </header>
+
+
+  <main id="top">
+    <!-- HERO -->
+    <section id="skills" class="hero">
+      <div class="container grid-2">
+        <div class="hero-copy">
+          <h1>Hi, I’m <span class="accent">Naing Naing Htun</span></h1>
+
+            <!-- Skill -->
+            <div class="container narrow">
+              <div class="tags">
+                <span class="tag sql">
+                  <i class="fas fa-database"></i>SQL
+                </span>
+                <span class="tag python">
+                  <i class="fab fa-python"></i>Python
+                </span>
+                <span class="tag pandas">
+                  <i class="fas fa-paw"></i>pandas
+                </span>
+                <span class="tag powerbi">
+                  <i class="fab fa-microsoft"></i>Power BI
+                </span>
+                <span class="tag tableau">
+                  <i class="fas fa-table"></i>Tableau
+                </span>
+                <span class="tag excel">
+                  <i class="fas fa-file-excel"></i>Excel
+                </span>
+                <span class="tag etl">
+                  <i class="fas fa-exchange-alt"></i>ETL
+                </span>
+                <span class="tag stats">
+                  <i class="fas fa-chart-line"></i>Statistics
+                </span>
+                <span class="tag eda">
+                  <i class="fas fa-search"></i>Exploratory Data Analysis
+                </span>
+                <span class="tag datamodel">
+                  <i class="fas fa-project-diagram"></i>Data Modeling
+                </span>
+                <span class="tag viz">
+                  <i class="fas fa-chart-pie"></i>Visualization
+                </span>
+              </div>
+            </div>
+          <p class="lead">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I am a skilled data analyst with expertise in <strong>SQL</strong>, <strong>Python</strong>, and business intelligence tools such as <strong>Power BI</strong> and <strong>Tableau</strong>. I specialize in converting raw data into actionable insights that support strategic decision-making. With advanced proficiency in Excel, I efficiently perform data cleaning and build modern, interactive dashboards that present information with clarity and impact. My analytical approach blends technical accuracy with thoughtful presentation, enabling effective data storytelling in complex business environments.</p>
+          <div class="cta-row">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn btn-outline" href="#contact">Get in Touch</a>
+          </div>
+         <ul class="quick-facts">
+            <li>📍 ChanAyeTharzan Township, Mandalay, Myanmar</li>
+            <li>🎓 Specialize English In Yadanarbon University </li>
+            <li>🎓 Google Data Analytics</li>
+            <li>💬 From spreadsheets to storytelling</li>
+          </ul> 
+        </div>
+        <div class="hero-card">
+          <div class="profile-card">
+            <img src="assets/img/rimi_photo.png" alt="Profile illustration" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="filters">
+          <button class="chip active" data-filter="all" onclick="filterProjects('all')">All</button>
+          <button class="chip" data-filter="excel" onclick="filterProjects('excel')">Excel</button>
+          <button class="chip" data-filter="sql" onclick="filterProjects('sql')">SQL</button>
+          <button class="chip" data-filter="power_bi" onclick="filterProjects('power_bi')">Power BI</button>
+          <button class="chip" data-filter="python" onclick="filterProjects('python')">Python</button>
+        </div>
+        <div class="grid-3" id="project-grid">
+          <!-- Project Card -->
+                    <!-- Super Store Project (project1 link) -->
+          <article class="project" data-tags="sql analytics">
+            <div class="project-thumb skeleton"> <a href="https://github.com/Rimi-S7/Rimi_Sql-Hub/commit/79e203978952365a54213259df0745f0124667f9" target="_blank">
+                  <img src="assets/img/super_store.jpg" alt="Superstore Analysis Dashboard"> </a> </div>
+            <div class="project-body">
+              <h3>Superstore Analysis</h3>
+              <p>Streamline EDA tasks, transforming, analyzing, and automating sales data insights with robust procedures and triggers.</p>
+              <div class="badges-container">
+                <span class="badge">SQL</span>
+                <span class="badge">Data Cleaning</span>
+                <span class="badge">Data Modeling</span>
+                <span class="badge">Data transformation</span>
+              </div>
+              <div class="links">
+                <a href="https://github.com/Rimi-S7/Rimi_Sql-Hub/commit/79e203978952365a54213259df0745f0124667f9" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+                    <!-- Student Habit and Behavior (project2 link) -->
+          <article class="project" data-tags="excel analytics">
+            <div class="project-thumb skeleton"> <a href="https://github.com/Rimi-S7/Rimi_Excel-Hub/commit/1c599ddf12bc4981155ed84bc823896520323592" target="_blank">
+              <img src="assets/img/students_photo.jpg" alt="Student Habits & Behavior Dashboard"> </a> </div>
+            <div class="project-body">
+              <h3>Student Habit And Behavior</h3>
+              <p>Designed an Excel dashboard applying exploratory data analysis to visualize student mental health, academic trends, and performance metrics.</p>
+              <div class="badges-container">
+                <span class="badge">Excel</span>
+                <span class="badge">Dashboard</span>
+                <span class="badge">Visualization</span>
+                <span class="badge">Data Analysis</span>
+              </div>
+              <div class="links">
+                <a href="https://github.com/Rimi-S7/Rimi_Excel-Hub/commit/1c599ddf12bc4981155ed84bc823896520323592" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+                    <!-- Sale Table Analysis (project3 link) -->
+          <article class="project" data-tags="python analytics">
+            <div class="project-thumb skeleton"> <a href="https://github.com/Rimi-S7/Rimi_Python-Hub/blob/main/sale_project.ipynb" target="_blank">
+              <img src="assets/img/sale_photo.jpg" alt="Sale Table Analysis"> </a> </div>
+            <div class="project-body">
+              <h3>Sale Table Analysis</h3>
+              <p>Build a complete analysis pipeline using pandas and seaborn to filter, group, reshape, and visualize data, revealing key customer and category trends.</p>
+              <div class="badges"><span>Python</span><span>pandas</span></div>
+              <div class="links">
+                <a href="https://github.com/Rimi-S7/Rimi_Python-Hub/blob/main/sale_project.ipynb" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+                    <!-- Concon Delivery Project (project4 link) -->
+          <article class="project" data-tags="sql analytics">
+            <div class="project-thumb skeleton"> <a href="https://github.com/Rimi-S7/Rimi_Sql-Hub/commit/f84b18c51db2be694241349a26308b8ffc613c05" target="_blank">
+              <img src="assets/img/delivery_photo.png" alt="Concon Delivery Project"> </a> </div>
+            <div class="project-body">
+              <h3>Concon Delivery Project</h3>
+              <p>Built joins, filters, and aggregations to analyze staff roles, departments, and salary trends.</p>
+              <div class="badges"> 
+                <span class="badge">SQL</span>
+                <span class="badge">Data Cleaning</span>
+                <span class="badge">Data Modeling</span>
+                <span class="badge">Data transformation</span>
+              </div>
+              <div class="links">
+                <a href="https://github.com/Rimi-S7/Rimi_Sql-Hub/commit/f84b18c51db2be694241349a26308b8ffc613c05" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+                    <!-- Fruit And Vegetable Price (project5 link) -->
+          <article class="project" data-tags="excel analytics">
+            <div class="project-thumb skeleton"> <a href="https://github.com/Rimi-S7/Rimi_Excel-Hub/commit/5f8b6194dd96ea5b14e8d615f5c0e963a05da1b1" target="_blank">
+              <img src="assets/img/fruit_photo.jpg" alt="Fruit And Vegetable Project"> </a> </div>
+            <div class="project-body">
+              <h3>Fruit And Vegetable Price</h3>
+              <p>Visualizes fruit and vegetable price trends by category, highlighting average, maximum, and preservation method comparisons.</p>
+              <div class="badges">
+                <span class="badge">Excel</span>
+                <span class="badge">Dashboard</span>
+                <span class="badge">Visualization</span>
+                <span class="badge">Data Analysis</span>
+              </div>
+              <div class="links">
+                <a href="https://github.com/Rimi-S7/Rimi_Excel-Hub/commit/5f8b6194dd96ea5b14e8d615f5c0e963a05da1b1" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+                    <!-- Coffee Shop (project6 link) -->
+          <article class="project" data-tags="python">
+            <div class="project-thumb skeleton"> <a href="https://github.com/Rimi-S7/Rimi_Python-Hub/commit/b240299ad0bb29fad4706af87be0f73ad420dfb5" target="_blank">
+              <img src="assets/img/coffee_photo.jpg" alt="Coffee Shop"> </a> </div>
+            <div class="project-body">
+              <h3>Coffee Shop</h3>
+              <p>Implements basic input driven decision logic to calculate total coffee order cost using conditional structures and user interaction simulation.</p>
+              <div class="badges"><span>Python</span></div>
+              <div class="links">
+                <a href="https://github.com/Rimi-S7/Rimi_Python-Hub/commit/b240299ad0bb29fad4706af87be0f73ad420dfb5" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+                      <!-- Real Estate Project (project7 link) -->
+          <article class="project" data-tags="excel analytics">
+            <div class="project-thumb skeleton"> <a href="https://www.kaggle.com/datasets/rimis7/real-estate-sales-dashboard?select=Real_Estate_Sales_Dashboard.xlsx" target="_blank">
+              <img src="assets/img/real_estate.jpeg" alt="Real Estate Project"> </a> </div>
+            <div class="project-body">
+              <h3>Real Estate Project</h3>
+              <p>Analyzes UK real estate sales using average ratios, sale and assessed values, residential types, and town level breakdowns for data driven market insights.</p>
+              <div class="badges">
+                <span class="badge">Excel</span>
+                <span class="badge">Dashboard</span>
+                <span class="badge">Visualization</span>
+                <span class="badge">Data Analysis</span>
+              </div>
+              <div class="links">
+                <a href="https://www.kaggle.com/datasets/rimis7/real-estate-sales-dashboard?select=Real_Estate_Sales_Dashboard.xlsx" target="_blank" rel="noopener">Kaggle</a>
+              </div>
+            </div>
+          </article>
+                      <!-- Healthcare Analysis (project8 link) -->
+          <article class="project" data-tags="sql analytics">
+            <div class="project-thumb skeleton"> <a href="https://github.com/Rimi-S7/Rimi_Sql-Hub/commit/028064209f87071b78e5c70af1297b86b5db2264" target="_blank">
+              <img src="assets/img/healthcare_photo.png" alt="Healthcare Analysis Project"> </a> </div>
+            <div class="project-body">
+              <h3>Healthcare Analysis</h3>
+              <p>Uncovered key healthcare insights through segmentation, filtering, exploratory queries, and trend identification to improve billing accuracy and patient care outcomes.</p>
+              <div class="badges">
+                <span class="badge">SQL</span>
+                <span class="badge">Data Cleaning</span>
+                <span class="badge">Data Modeling</span>
+                <span class="badge">Data transformation</span>
+              </div>
+              <div class="links">
+                <a href="https://github.com/Rimi-S7/Rimi_Sql-Hub/commit/028064209f87071b78e5c70af1297b86b5db2264" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+                      <!-- Employee Burnout Dashboard (project9 link) -->
+          <article class="project" data-tags="power_bi analytics">
+            <div class="project-thumb skeleton"> <a href="https://github.com/Rimi-S7/Rimi_Power-BI-Hub/commit/fa7102167b3757a9eb395d9074ad8559c02dc2d8" target="_blank">
+              <img src="assets/img/burnout_photo.webp" alt="Employee Burnout Dashboard"> </a> </div>
+            <div class="project-body">
+              <h3>Employee Burnout Dashboard</h3>
+              <p>Summarizes employee burnout trends by visualizing key patterns across gender, stress levels, satisfaction scores, experience, job roles, and burnout counts.</p>
+              <div class="badges">
+                <span class="badge">Power BI</span>
+                <span class="badge">Dashboard</span>
+                <span class="badge">Visualization</span>
+                <span class="badge">Data Analysis</span>
+              </div>
+              <div class="links">
+                <a href="https://github.com/Rimi-S7/Rimi_Power-BI-Hub/commit/fa7102167b3757a9eb395d9074ad8559c02dc2d8" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+                      <!-- Coffee Shop Sale Dashboard (project10 link) -->
+          <article class="project" data-tags="power_bi analytics">
+            <div class="project-thumb skeleton"> <a href="https://github.com/Rimi-S7/Rimi_Power-BI-Hub/commit/ed3e3a16ca0643984aafdf57a7b6d619431a43e8" target="_blank">
+              <img src="assets/img/coffee_dashboard_photo.png" alt="Coffee Shop Sale Dashboard"> </a> </div>
+            <div class="project-body">
+              <h3>Coffee Shop Sale Dashboard</h3>
+              <p>Apply exploratory data analysis to uncover beverage popularity, peak sales periods, and dominant payment methods in coffee shop transactions using structured transformations.</p>
+              <div class="badges">
+                <span class="badge">Power BI</span>
+                <span class="badge">Dashboard</span>
+                <span class="badge">Visualization</span>
+                <span class="badge">Data Analysis</span>
+              </div>
+              <div class="links">
+                <a href="https://github.com/Rimi-S7/Rimi_Power-BI-Hub/commit/ed3e3a16ca0643984aafdf57a7b6d619431a43e8" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>About</h2>
+        <p>I’m a data analyst focused on delivering business value through exploratory analysis, KPI design, and automation. My work spans data cleaning, modeling, and visualization. I enjoy collaborating with stakeholders, defining clear problem statements, and iterating rapidly to actionable results.</p>
+        <div class="highlights">
+          <div class="card">
+            <h3>What I do</h3>
+            <ul>
+              <li>ETL with SQL & Python</li>
+              <li>Cleaning and shaping insights with Excel</li>
+              <li>Interactive dashboards (Excel, Power BI, Tableau)</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Industries</h3>
+            <ul>
+              <li>Retail & Ecommerce</li>
+              <li>Education & Workforce</li>
+              <li>Finance</li>
+              <li>Healthcare</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Tools</h3>
+            <ul>
+              <li>SQL</li>
+              <li>Excel(Power Query, Pivot)</li>
+              <li>Power BI</li>
+              <li>Tableau</li>
+              <li>Python(Pandas,Matplotlib,
+                 Seaborn,Web Scraping)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section alt">
+      <div class="container narrow">
+        <h2>Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="t-meta">2024–Present</div>
+            <div class="t-body">
+              <h3>Data Analyst · Teacher</h3>
+              <p>Since 2024, I have served as a data analysis instructor for children, teaching core skills in SQL and Python with pandas. I guide students in using Power BI, Tableau, and Excel for data visualization, and help them apply the Exploratory Data Analysis (EDA) process through structured, hands on projects.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="t-meta">2022–2025</div>
+            <div class="t-body">
+              <h3>Business Development Specialist · (Yoma Private Co;Ltd) </h3>
+              <p>I worked as a Business Development Specialist at Local Bank Cooperative Company. During this time, I explored a wide range of business sectors and gained meaningful insights into different industries. I developed strong communication and leadership skills, refined my ability to manage complaints and resolve issues effectively, and handled extensive data related to payroll systems with accuracy and care.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2>Contact</h2>
+        <p>If you want to hire me,You can reach me through email or LinkedIn.</p>
+        <div class="contact-actions">
+          <a class="btn btn-outline" href="mailto:remisslancer@gmail.com" target="_blank" rel="noopener">Email</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/naing-naing-htun-899018266" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-outline" href="https://github.com/Rimi-S7" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-outline" href="https://www.kaggle.com/rimis7" target="_blank" rel="noopener">Kaggle</a> 
+          <a class="btn btn-outline" href="https://www.facebook.com/share/1HZLAfke3B/" target="_blank" rel="noopener">Facebook</a>
+          <!-- add this to color <a class="btn" href="mailto:remisslancer@gmail.com" target="_blank" rel="noopener">Email</a> -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Naing Naing Htun — Data Analytics Portfolio</span>
+      <div class="small-links">
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

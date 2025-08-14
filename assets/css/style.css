@@ -1,0 +1,312 @@
+/* -------- Base -------- */
+:root {
+  --bg: #0b0e14;
+  --panel: #121826;
+  --panel-alt: #101521;
+  --text: #e6e9ef;
+  --muted: #9aa4b2;
+  --accent: #5eead4;
+  --accent-2: #7aa2f7;
+  --border: #1f2937;
+  --chip: #1a2234;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: linear-gradient(180deg, var(--bg), #0e1422 60%);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+img { max-width: 100%; display: block; }
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.narrow { width: min(840px, 92%); }
+
+a { color: var(--text); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.muted { color: var(--muted); font-weight: 400; }
+
+/* -------- Header -------- */
+.site-header {
+  position: sticky; top: 0; z-index: 20;
+  backdrop-filter: blur(8px);
+  background: rgba(11,14,20,0.6);
+  border-bottom: 1px solid var(--border);
+}
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 0;
+}
+.brand { font-weight: 700; letter-spacing: 0.2px; }
+.nav a { margin: 0 10px; color: var(--muted); }
+.nav a:hover { color: var(--text); }
+.nav .btn { margin-left: 8px; }
+
+.nav-toggle { display: none; background: none; border: 1px solid var(--border); color: var(--text); padding: 6px 10px; border-radius: 6px; }
+
+
+/* -------- Buttons -------- */
+.btn {
+  display: inline-block; padding: 10px 16px;
+  background: var(--accent-2); color: #0b0e14; border-radius: 10px; font-weight: 700;
+  border: 1px solid transparent;
+  transition: transform 0.06s ease, filter 0.2s ease;
+}
+.btn:hover { text-decoration: none; filter: brightness(1.05); transform: translateY(-1px); }
+.btn-outline {
+  background: transparent; border: 1px solid var(--border); color: var(--text);
+}
+.btn-small { padding: 6px 10px; font-size: 0.9rem; }
+
+/* -------- Sections -------- */
+.section { padding: 68px 0; border-top: 1px solid var(--border); }
+.section.alt { background: var(--panel); }
+.section h2 { font-size: 1.8rem; margin: 0 0 16px; }
+.lead { color: var(--muted); }
+
+.grid-2 {
+  display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: center;
+}
+.grid-3 {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+}
+.highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+
+.card {
+  background: var(--panel-alt);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px 18px;
+}
+
+.tags span, .badges span {
+  display: inline-block; background: var(--chip); border: 1px solid var(--border);
+  padding: 6px 10px; border-radius: 999px; margin: 6px 6px 0 0; color: var(--muted);
+}
+
+/* -------- Hero -------- */
+.hero { padding: 64px 0 40px; }
+.accent { color: var(--accent); }
+.cta-row .btn { margin-right: 8px; }
+.quick-facts { list-style: none; padding: 0; margin: 12px 0 0; color: var(--muted); }
+.quick-facts li { margin-bottom: 4px; }
+
+.profile-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 16px;
+}
+.profile-card img { border-radius: 16px; }
+.profile-card .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
+.stat { font-weight: 700; font-size: 1.3rem; }
+.label { display: block; color: var(--muted); font-size: 0.85rem; }
+
+/* -------- Projects -------- */
+.filters { margin: 10px 0 18px; }
+.chip {
+  background: var(--chip); border: 1px solid var(--border); color: var(--text);
+  border-radius: 999px; padding: 6px 12px; cursor: pointer; margin-right: 8px;
+}
+.chip.active { background: var(--accent); color: #0b0e14; border-color: transparent; }
+
+.project {
+  background: var(--panel-alt);
+  border: 1px solid var(--border);
+  border-radius: 16px; overflow: hidden;
+  display: flex; flex-direction: column;
+}
+.project-thumb { height: 150px; background: #0e1420; }
+.skeleton { position: relative; overflow: hidden; }
+.skeleton::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.06), transparent);
+  animation: shine 1.2s infinite;
+}
+@keyframes shine { from{transform:translateX(-100%)} to{transform:translateX(100%)} }
+.project-body { padding: 14px 14px 16px; }
+.project h3 { margin: 0 0 6px; }
+.project .links a { margin-right: 12px; color: var(--accent); }
+.project .links a:hover { text-decoration: underline; }
+
+/* -------- Timeline -------- */
+.timeline { border-left: 2px solid var(--border); margin-left: 8px; padding-left: 14px; }
+.timeline-item { margin: 14px 0 20px; }
+.t-meta { color: var(--muted); font-size: 0.9rem; }
+.t-body h3 { margin: 4px 0 6px; }
+
+/* -------- Footer -------- */
+.site-footer { padding: 18px 0; border-top: 1px solid var(--border); background: #0e1420; }
+.footer-inner { display: flex; align-items: center; justify-content: space-between; }
+.small-links a { color: var(--muted); }
+.small-links a:hover { color: var(--text); }
+
+/* -------- Responsive -------- */
+@media (max-width: 900px) {
+  .grid-2 { grid-template-columns: 1fr; }
+  .grid-3 { grid-template-columns: 1fr 1fr; }
+  .highlights { grid-template-columns: 1fr; }
+  .nav { display: none; }
+  .nav.open { display: block; position: absolute; right: 4%; top: 56px; background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 10px; }
+  .nav a { display: block; margin: 8px 0; }
+  .nav-toggle { display: inline-block; }
+}
+
+@media (max-width: 560px) {
+  .grid-3 { grid-template-columns: 1fr; }
+}
+
+/* ---------- Skill -------------- */
+/* Base icon spacing and sizing */
+.tag i {
+  margin-right: 6px;
+  font-size: 1em;
+  vertical-align: middle;
+  transition: color 0.2s ease;
+}
+
+/* SQL */
+.tag.sql i {
+  color: #f39c12;
+}
+.tag.sql:hover i {
+  color: #d68910;
+}
+
+/* Python */
+.tag.python i {
+  color: #306998;
+}
+.tag.python:hover i {
+  color: #28587a;
+}
+
+/* pandas */
+.tag.pandas i {
+  color: #150458;
+}
+.tag.pandas:hover i {
+  color: #120345;
+}
+
+/* Power BI */
+.tag.powerbi i {
+  color: #f2c811;
+}
+.tag.powerbi:hover i {
+  color: #d1b20f;
+}
+
+/* Tableau */
+.tag.tableau i {
+  color: #e97627;
+}
+.tag.tableau:hover i {
+  color: #cc6c22;
+}
+
+/* Excel */
+.tag.excel i {
+  color: #217346;
+}
+.tag.excel:hover i {
+  color: #1a5738;
+}
+
+/* ETL */
+.tag.etl i {
+  color: #16a085;
+}
+.tag.etl:hover i {
+  color: #13816f;
+}
+
+/* Statistics */
+.tag.stats i {
+  color: #e74c3c;
+}
+.tag.stats:hover i {
+  color: #cf4435;
+}
+
+/* EDA */
+.tag.eda i {
+  color: #9b59b6;
+}
+.tag.eda:hover i {
+  color: #884da0;
+}
+
+/* Data Modeling */
+.tag.datamodel i {
+  color: #2ecc71;
+}
+.tag.datamodel:hover i {
+  color: #27ae60;
+}
+
+/* Visualization */
+.tag.viz i {
+  color: #3498db;
+}
+.tag.viz:hover i {
+  color: #2e8ab6;
+}
+
+
+      /* ------- All project hover animation effect-------- */
+      .project {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+}
+
+/* ---------- Project 1 -------------- */
+.link-h3 {
+  font-size: 1.3em;       /* Matches h3 size */
+  font-weight: bold;       /* Matches h3 weight */
+  text-decoration: none;   /* Removes underline */
+  color: inherit;          /* Keeps text color consistent */
+  display: inline-block;   /* Ensures spacing behaves like block elements */
+}
+
+.link-h3:hover,
+.link-h3:focus,
+.link-h3:active {
+  text-decoration: none;   /* Prevents underline on interaction */
+}
+
+.link-h3:hover {
+  color: #007acc; /* Or any accent color you like */
+}
+
+/* ---- Tag add on Project 1 --------*/
+.badges-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.badge {
+  background-color: #1b2234; /* extracted from badge background in photo */
+  color: #888fa1;            /* light gray text from photo */
+  font-size: 15px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: 500;
+  white-space: nowrap;
+}
